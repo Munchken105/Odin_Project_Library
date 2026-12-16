@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <div class="grid-wrapper">
+        <div class="header">
+            <h1 class="header-title">YourLib</h1>
+            <button command="show-modal" commandfor="my-dialog">Add Book</button>
+            <dialog id="my-dialog">
+                <!--need to prevent default from dialouge and form-->
+                <form action=""></form>
+                <button commandfor="my-dialog" command="close">Close</button>
+            </dialog>
+            
+        </div>
+    </div>
+</body>
+</html>

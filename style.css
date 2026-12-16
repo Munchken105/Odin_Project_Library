@@ -1,0 +1,13 @@
+body{
+    margin: 0;
+}
+
+.grid-wrapper{
+    display: grid;
+    grid-template-areas:"header" ;
+}
+
+.header{
+    display: grid;
+    grid-area: header;
+}
