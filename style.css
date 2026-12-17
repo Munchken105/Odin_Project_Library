@@ -1,5 +1,7 @@
 body{
     margin: 0;
+    background-color: #e2e8f0;
+    min-height: 100vh;
 }
 
 .grid-wrapper{
@@ -13,6 +15,7 @@ body{
     grid-area: header;
     background-color: darkcyan;
     grid-template-areas: "header-title add-book";
+    margin-bottom: 30px;
 }
 
 .header button{
@@ -38,4 +41,77 @@ body{
 .main-content{
     display: grid;
     grid-area: main;
+    grid-template-areas: "cards" ;
+}
+
+#cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(250px, 100%),500px));
+    gap: 20px;
+    justify-content: start;
+    margin: 20px;
+}
+
+.card{
+    display: grid;
+    background-color: white;
+    color: #1e293b;
+    grid-template-areas: "card-text card-text"
+                         "read-btn remove-btn";
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    min-height: 150px;
+
+    padding: 24px;
+    gap: 20px;
+    
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.08);
+    transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.card-text{
+    grid-area: card-text;
+    font-size: 18px;
+    line-height: 1.6;
+    margin: 0;
+    overflow-wrap: anywhere;
+    justify-self: center;
+}
+
+.card button{
+    border-radius: 8px;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    width: fit-content;
+    padding: 10px 14px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.read-btn{
+    grid-area: read-btn;
+    background-color: blue;
+    justify-self: start;
+    align-self: end;
+}
+
+.read-btn:hover {
+    background-color: #1d4ed8;
+}
+
+.remove-btn{
+    background-color: darkred;
+    grid-area: remove-btn;
+    justify-self: end;
+    align-self: end;
+}
+
+.remove-btn:hover{
+    background-color: #b91c1c;
 }
