@@ -4,10 +4,38 @@ body{
 
 .grid-wrapper{
     display: grid;
-    grid-template-areas:"header" ;
+    grid-template-areas:"header"
+                        "main";
 }
 
 .header{
     display: grid;
     grid-area: header;
+    background-color: darkcyan;
+    grid-template-areas: "header-title add-book";
+}
+
+.header button{
+    background-color: lightgray;
+    text-align: center;
+    text-decoration: none;
+    font-size: 24px;
+    border-radius: 12px;
+    justify-self: end;
+    align-self: center;
+}
+
+.header-title{
+    grid-area: header-title;
+    margin-left: 20px;
+}
+
+.add-book{
+    grid-area: add-book;
+    margin-right: 20px;
+}
+
+.main-content{
+    display: grid;
+    grid-area: main;
 }

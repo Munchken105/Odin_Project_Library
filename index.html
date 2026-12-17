@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,18 +8,24 @@
     <link rel="stylesheet" href="style.css">
     <script src="main.js" defer></script>
 </head>
+
 <body>
     <div class="grid-wrapper">
         <div class="header">
             <h1 class="header-title">YourLib</h1>
-            <button command="show-modal" commandfor="my-dialog">Add Book</button>
+            <button class="add-book" command="show-modal" commandfor="my-dialog">Add Book</button>
             <dialog id="my-dialog">
                 <!--need to prevent default from dialouge and form-->
                 <form action=""></form>
                 <button commandfor="my-dialog" command="close">Close</button>
             </dialog>
-            
+        </div>
+        <div class="main-content">
+            <div class="cards">
+                <!--this is where the cards will go for each book-->>
+            </div>
         </div>
     </div>
 </body>
+
 </html>

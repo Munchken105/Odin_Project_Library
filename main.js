@@ -26,7 +26,8 @@ function addBookToLibrary(objBook){
 //function that loops through the array and displays each book on the page.
 function displayBook(){
     for (let i = 0; i < myLibrary.length ;i++){
-
+        currBook = myLibrary[i];
+        
     }
 }
 
